@@ -1,0 +1,1 @@
+Fair, I piled up too many things at once. Forget the cleanup and the .get test for now. There's just one thing to build: a script that reads a text file and prints its 10 most common words. You already have the counting part, so the only new bit is reading the file.
