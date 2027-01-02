@@ -1,0 +1,257 @@
+{
+  "React dev, Lumio, Bangalore. 3 yrs exp. 8-12 LPA": {
+    "is_job_post": true,
+    "title": "React dev",
+    "company": "Lumio",
+    "cities": [
+      "Bangalore"
+    ],
+    "remote": false,
+    "min_years": 3,
+    "salary_min_lakh_per_year": 8.0,
+    "salary_max_lakh_per_year": 12.0
+  },
+  "\n        Just sharing an update:\n        Lumora Technologies has successfully completed 5 years in Bangalore!\n        We currently have 3 development teams working on React, Python and AI.\n        Our engineers have salaries ranging between 8-15 LPA.\n        Looking forward to expanding our engineering capabilities next year.\n        Happy anniversary to the entire team!\n        ": {
+    "is_job_post": false,
+    "title": null,
+    "company": null,
+    "cities": [],
+    "remote": false,
+    "min_years": null,
+    "salary_min_lakh_per_year": null,
+    "salary_max_lakh_per_year": null
+  },
+  "\n        Hiring Alert\n\n        Company: Nexora Digital\n        Position: Backend Developer (Python / FastAPI)\n        Locations: Bangalore OR Hyderabad (candidate can choose either)\n        Experience: 2-4 years\n        CTC: 10-16 LPA depending on interview performance.\n\n        Must have experience with PostgreSQL, Redis and REST APIs.\n        Immediate joiners preferred. Please share your updated CV.\n        ": {
+    "is_job_post": true,
+    "title": "Backend Developer (Python / FastAPI)",
+    "company": "Nexora Digital",
+    "cities": [
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "remote": false,
+    "min_years": 2,
+    "salary_min_lakh_per_year": 10.0,
+    "salary_max_lakh_per_year": 16.0
+  },
+  "\n        We're expanding at CloudVanta!\n\n        Role: Full Stack Engineer\n        Stack: Next.js, TypeScript, Node.js, PostgreSQL\n        Experience: 3+ years building production applications.\n\n        Location: Fully remote. Work from anywhere in India.\n        No office attendance required. Candidates from any Indian city\n        are welcome.\n\n        Compensation: 15-22 LPA.\n        Good communication and ownership skills are important.\n        Apply through careers@cloudvanta.example\n        ": {
+    "is_job_post": true,
+    "title": "Full Stack Engineer",
+    "company": "CloudVanta",
+    "cities": [],
+    "remote": true,
+    "min_years": 3,
+    "salary_min_lakh_per_year": 15.0,
+    "salary_max_lakh_per_year": 22.0
+  },
+  "\n        Hiring: Junior Software Developer | ByteForge Labs\n\n        Location: Pune\n        Eligibility:\n        - 2025/2026 graduates\n        - Freshers welcome (0 years experience)\n        - Candidates with up to 1 year of internship or professional\n          experience can also apply.\n\n        Skills: Java, Spring Boot, SQL and basic DSA.\n        Salary: 4.5-6 LPA.\n        Internship experience is an advantage but not mandatory.\n\n        Please mention your graduation year in the application.\n        ": {
+    "is_job_post": true,
+    "title": "Junior Software Developer",
+    "company": "ByteForge Labs",
+    "cities": [
+      "Pune"
+    ],
+    "remote": false,
+    "min_years": 0,
+    "salary_min_lakh_per_year": 4.5,
+    "salary_max_lakh_per_year": 6.0
+  },
+  "\n        Hiring Now | PixelNest Systems\n\n        We are looking for a React.js Developer to join our frontend team\n        in Chennai.\n\n        Requirements:\n        - Strong JavaScript and TypeScript fundamentals\n        - React hooks and state management\n        - REST API integration\n        - Familiarity with Git and frontend testing.\n\n        Compensation: 9-14 LPA based on technical assessment.\n        Hybrid working model, 3 days from office.\n\n        Interested candidates can DM their portfolio and resume.\n        ": {
+    "is_job_post": true,
+    "title": "React.js Developer",
+    "company": "PixelNest Systems",
+    "cities": [
+      "Chennai"
+    ],
+    "remote": false,
+    "min_years": null,
+    "salary_min_lakh_per_year": 9.0,
+    "salary_max_lakh_per_year": 14.0
+  },
+  "\n        Opening at DevOrbit Technologies\n\n        Position: Software Engineer - Backend\n        Location: Gurgaon (office-based)\n        Experience: Minimum 4 years.\n\n        Tech stack:\n        Python, Django, Celery, PostgreSQL, Docker and AWS.\n\n        We need someone who has handled production workloads and\n        understands database optimisation and API performance.\n\n        Immediate joiners preferred, although candidates with a\n        30-day notice period can also apply.\n\n        Share your profile with hiring@devorbit.example.\n        ": {
+    "is_job_post": true,
+    "title": "Software Engineer - Backend",
+    "company": "DevOrbit Technologies",
+    "cities": [
+      "Gurgaon"
+    ],
+    "remote": false,
+    "min_years": 4,
+    "salary_min_lakh_per_year": null,
+    "salary_max_lakh_per_year": null
+  },
+  "\n        Need a Python Developer ASAP!\n\n        Company: QuantaLoop Innovations\n        Location: Bangalore / Bengaluru\n        Experience: 2+ years in Python, Flask or FastAPI.\n\n        Budget is around 60k per month (fixed monthly salary).\n        Depending on the candidate, we can stretch to 75,000 monthly.\n\n        This is a full-time, work-from-office position.\n        Knowledge of PostgreSQL and cloud deployment is mandatory.\n\n        Only candidates who can join within 15 days should apply.\n        ": {
+    "is_job_post": true,
+    "title": "Python Developer",
+    "company": "QuantaLoop Innovations",
+    "cities": [
+      "Bangalore"
+    ],
+    "remote": false,
+    "min_years": 2,
+    "salary_min_lakh_per_year": 7.2,
+    "salary_max_lakh_per_year": 9.0
+  },
+  "\n        Hi everyone! Looking for new opportunities. Please help with\n        referrals if possible.\n\n        I'm a React and Node.js developer with 2.5 years of experience.\n        Currently based in Bangalore but open to relocating to Pune\n        or Hyderabad.\n\n        Skills: React, Next.js, JavaScript, Express, MongoDB and AWS.\n        My current CTC is 6 LPA and expected CTC is around 9-10 LPA.\n\n        Notice period: 30 days.\n        Available for immediate interviews.\n\n        Please DM me if you know of any suitable openings.\n        Thanks in advance!\n        ": {
+    "is_job_post": false,
+    "title": null,
+    "company": null,
+    "cities": [],
+    "remote": false,
+    "min_years": null,
+    "salary_min_lakh_per_year": null,
+    "salary_max_lakh_per_year": null
+  },
+  "\n        URGENT HIRING - PLEASE SHARE IN YOUR NETWORK\n\n        Hi all,\n\n        One of our client companies, VeyraStack Technologies, is\n        looking for multiple developers. This is NOT an internship.\n\n        1) Frontend Developer - React / Next.js\n        2) Backend Developer - Python / FastAPI\n        3) Full Stack Developer - MERN\n\n        Exp: 2 to 5 years (depending on position).\n        Candidates with minimum 2 yrs of relevant hands-on experience\n        are preferred. Strong project experience is a must.\n\n        Location: Bangalore OR Chennai.\n        Bangalore candidates will work from office.\n        Chennai team has a hybrid arrangement (2 days office).\n\n        Some flexibility for exceptional candidates, but this is NOT\n        a completely remote opportunity.\n\n        Salary: 8-18 LPA depending on role and interview.\n        Frontend: 8-12 LPA\n        Backend: 10-15 LPA\n        Full stack: 12-18 LPA\n\n        Skills required:\n        React, Next.js, Python, Node, SQL, MongoDB, Git, Docker.\n        Notice period: Immediate to 30 days preferred.\n\n        Please don't call directly.\n        Send resume with:\n        Name:\n        Total experience:\n        Relevant experience:\n        Current location:\n        Expected CTC:\n        Notice period:\n\n        Forwarded as received. Salary and role allocation subject to\n        final discussion with the hiring team.\n\n        Contact: hr@veyrastack.example\n\n        Share with anyone who might be interested. Thanks!\n        ": {
+    "is_job_post": true,
+    "title": "Developer (Frontend, Backend, Full Stack)",
+    "company": "VeyraStack Technologies",
+    "cities": [
+      "Bangalore",
+      "Chennai"
+    ],
+    "remote": false,
+    "min_years": 2,
+    "salary_min_lakh_per_year": 8.0,
+    "salary_max_lakh_per_year": 18.0
+  },
+  "Support Executive, Kavro, Jaipur. 1+ yr exp. \u20b960,000 per month": {
+    "is_job_post": true,
+    "title": "Support Executive",
+    "company": "Kavro",
+    "cities": [
+      "Jaipur"
+    ],
+    "remote": false,
+    "min_years": 1,
+    "salary_min_lakh_per_year": 7.2,
+    "salary_max_lakh_per_year": 7.2
+  },
+  "Hi all, I'm a React dev with 2 yrs exp, looking for a role in Pune. Expecting 8 LPA": {
+    "is_job_post": false,
+    "title": null,
+    "company": null,
+    "cities": [],
+    "remote": false,
+    "min_years": null,
+    "salary_min_lakh_per_year": null,
+    "salary_max_lakh_per_year": null
+  },
+  "\ud83d\udea8URGENT hiring\ud83d\udea8 frontend devloper (React) @ Brightloop!! loc - BLR, remote ok for right candidate. exp 1-3 yrs, ctc upto 9 lpa + incentives. freshers pls dont apply \ud83d\ude4f": {
+    "is_job_post": true,
+    "title": "Frontend Developer (React)",
+    "company": "Brightloop",
+    "cities": [
+      "Bangalore"
+    ],
+    "remote": true,
+    "min_years": 1,
+    "salary_min_lakh_per_year": null,
+    "salary_max_lakh_per_year": 9.0
+  },
+  "\n        Hiring SDE-1 at Nimbuzo, Hyderabad / Remote.\n        0-2 yrs exp. CTC 6-10 LPA\n        ": {
+    "is_job_post": true,
+    "title": "SDE-1",
+    "company": "Nimbuzo",
+    "cities": [
+      "Hyderabad"
+    ],
+    "remote": true,
+    "min_years": 0,
+    "salary_min_lakh_per_year": 6.0,
+    "salary_max_lakh_per_year": 10.0
+  },
+  "\n        Backend Engineer, Tarqen Labs, Noida.\n        Hybrid, 3 days in office.\n        4+ yrs. Salary: best in industry\n        ": {
+    "is_job_post": true,
+    "title": "Backend Engineer",
+    "company": "Tarqen Labs",
+    "cities": [
+      "Noida"
+    ],
+    "remote": false,
+    "min_years": 4,
+    "salary_min_lakh_per_year": null,
+    "salary_max_lakh_per_year": null
+  },
+  "\n        Intern at Pixelmoor, Pune.\n        Stipend 25,000/month for 6 months.\n        Freshers welcome\n        ": {
+    "is_job_post": true,
+    "title": "Intern",
+    "company": "Pixelmoor",
+    "cities": [
+      "Pune"
+    ],
+    "remote": false,
+    "min_years": 0,
+    "salary_min_lakh_per_year": 3.0,
+    "salary_max_lakh_per_year": 3.0
+  },
+  "\n        We've closed the React Developer role at Ovantra\n        (Chennai, 12 LPA).\n        Thanks to everyone who applied!\n        ": {
+    "is_job_post": false,
+    "title": null,
+    "company": null,
+    "cities": [],
+    "remote": false,
+    "min_years": null,
+    "salary_min_lakh_per_year": null,
+    "salary_max_lakh_per_year": null
+  },
+  "\n        Data Engineer, Quillstack.\n        Mumbai or Gurugram.\n        5+ yrs.\n        Pay 1.2L to 1.5L per month\n        ": {
+    "is_job_post": true,
+    "title": "Data Engineer",
+    "company": "Quillstack",
+    "cities": [
+      "Mumbai",
+      "Gurugram"
+    ],
+    "remote": false,
+    "min_years": 5,
+    "salary_min_lakh_per_year": 14.4,
+    "salary_max_lakh_per_year": 18.0
+  },
+  "Hiring SDE-1 at Nimbuzo, Hyderabad / Remote. 0-2 yrs exp. CTC 6-10 LPA": {
+    "is_job_post": true,
+    "title": "SDE-1",
+    "company": "Nimbuzo",
+    "cities": [
+      "Hyderabad"
+    ],
+    "remote": true,
+    "min_years": 0,
+    "salary_min_lakh_per_year": 6.0,
+    "salary_max_lakh_per_year": 10.0
+  },
+  "\n        Frontend Developer\n\n        Company: HackedIn Solutions\n        Location: Bengaluru, Karnataka, India\n        Working style: Hybrid\n        Experience: 1\u20134 years\n        Openings: 2\n\n        Responsibilities:\n        - Build production interfaces using React and TypeScript.\n        - Own performance budgets and improve Core Web Vitals.\n        - Implement accessible interfaces following WCAG 2.1 AA.\n        - Maintain and extend shared component libraries.\n\n        Requirements:\n        - Strong React and modern JavaScript.\n        - TypeScript experience in production.\n        - CSS, responsive design and animation.\n        - Understanding of browser rendering and accessibility.\n\n        Salary: \u20b96 LPA \u2013 \u20b913 LPA per year.\n        ": {
+    "is_job_post": true,
+    "title": "Frontend Developer",
+    "company": "HackedIn Solutions",
+    "cities": [
+      "Bangalore"
+    ],
+    "remote": false,
+    "min_years": 1,
+    "salary_min_lakh_per_year": 6.0,
+    "salary_max_lakh_per_year": 13.0
+  },
+  "\n        Software Engineer II \u2013 Full Stack Developer\n\n        Company: Honeywell\n        Location: Bangalore, Karnataka\n        Working style: Hybrid\n        Experience: 4+ years\n\n        Tech stack:\n        React.js, .NET Core, Microsoft Azure.\n\n        Responsibilities:\n        - Design and build cloud-native SaaS applications.\n        - Develop full-stack features across UI, APIs and services.\n        - Work with microservices architecture.\n        - Handle deployment and application scalability.\n        - Mentor junior engineers.\n\n        Reports to: Senior Software Engineering Supervisor.\n        ": {
+    "is_job_post": true,
+    "title": "Software Engineer II \u2013 Full Stack Developer",
+    "company": "Honeywell",
+    "cities": [
+      "Bangalore"
+    ],
+    "remote": false,
+    "min_years": 4,
+    "salary_min_lakh_per_year": null,
+    "salary_max_lakh_per_year": null
+  },
+  "\n        Senior Backend Engineer (Go)\n\n        Company: Estackly\n        Location: Remote, India\n        Employment: Full-time\n        Experience: 4+ years\n        Salary: \u20b925\u201340 LPA\n        Posted: 31 October 2026\n\n        Responsibilities:\n        - Design and build backend features for checkout and payments.\n        - Integrate payment and courier providers.\n        - Improve query performance and background jobs.\n        - Maintain monitoring and platform reliability.\n        - Review code and write tests.\n\n        Requirements:\n        - 4+ years building production web backends.\n        - At least 2 years of Go experience.\n        - Strong SQL and PostgreSQL knowledge.\n        - Experience with payment or billing systems.\n        - Comfortable working remotely.\n        ": {
+    "is_job_post": true,
+    "title": "Senior Backend Engineer (Go)",
+    "company": "Estackly",
+    "cities": [],
+    "remote": true,
+    "min_years": 4,
+    "salary_min_lakh_per_year": 25.0,
+    "salary_max_lakh_per_year": 40.0
+  }
+}

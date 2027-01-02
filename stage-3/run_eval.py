@@ -1,7 +1,6 @@
 import json
 import sys
 from pathlib import Path
-import importlib.util
 
 HERE = Path(__file__).parent
 sys.path.append(str(HERE.parent / "stage_2"))

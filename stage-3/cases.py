@@ -10,8 +10,6 @@ cases = [
             "salary_max_lakh_per_year": 12,
         },
     },
-
-    # 2. Not a job at all
     {
         "post": """
         Just sharing an update:
@@ -30,8 +28,6 @@ cases = [
             "salary_max_lakh_per_year": None,
         },
     },
-
-    # 3. Two cities
     {
         "post": """
         Hiring Alert
@@ -54,8 +50,6 @@ cases = [
             "salary_max_lakh_per_year": 16,
         },
     },
-
-    # 4. Remote
     {
         "post": """
         We're expanding at CloudVanta!
@@ -81,8 +75,6 @@ cases = [
             "salary_max_lakh_per_year": 22,
         },
     },
-
-    # 5. Freshers welcome
     {
         "post": """
         Hiring: Junior Software Developer | ByteForge Labs
@@ -109,8 +101,6 @@ cases = [
             "salary_max_lakh_per_year": 6,
         },
     },
-
-    # 6. Experience not mentioned
     {
         "post": """
         Hiring Now | PixelNest Systems
@@ -138,8 +128,6 @@ cases = [
             "salary_max_lakh_per_year": 14,
         },
     },
-
-    # 7. Salary not mentioned
     {
         "post": """
         Opening at DevOrbit Technologies
@@ -168,8 +156,6 @@ cases = [
             "salary_max_lakh_per_year": None,
         },
     },
-
-    # 8. Monthly salary
     {
         "post": """
         Need a Python Developer ASAP!
@@ -195,8 +181,6 @@ cases = [
             "salary_max_lakh_per_year": 9,
         },
     },
-
-    # 9. Candidate looking for a job
     {
         "post": """
         Hi everyone! Looking for new opportunities. Please help with
@@ -224,8 +208,6 @@ cases = [
             "salary_max_lakh_per_year": None,
         },
     },
-
-    # 10. Long, messy WhatsApp forward
     {
         "post": """
         URGENT HIRING - PLEASE SHARE IN YOUR NETWORK
@@ -282,21 +264,55 @@ cases = [
             "min_years": 2,
             "salary_min_lakh_per_year": 8,
             "salary_max_lakh_per_year": 18,
-        },  
-    },
-        {
-        "post": "Support Executive, Kavro, Jaipur. 1+ yr exp. ₹60,000 per month",
-        "expected": {
-            "is_job_post": True,
-            "cities": ["Jaipur"],
-            "remote": False,
-            "min_years": 1,
-            "salary_min_lakh_per_year": 7.2,
-            "salary_max_lakh_per_year": 7.2,
         },
     },
     {
-        "post": "Hi all, I'm a React dev with 2 yrs exp, looking for a role in Pune. Expecting 8 LPA",
+        "post": "Hiring SDE-1 at Nimbuzo, Hyderabad / Remote. 0-2 yrs exp. CTC 6-10 LPA",
+        "expected": {
+            "is_job_post": True,
+            "cities": ["Hyderabad"],
+            "remote": True,
+            "min_years": 0,
+            "salary_min_lakh_per_year": 6,
+            "salary_max_lakh_per_year": 10,
+        },
+    },
+    {
+        "post": """
+        Backend Engineer, Tarqen Labs, Noida.
+        Hybrid, 3 days in office.
+        4+ yrs. Salary: best in industry
+        """,
+        "expected": {
+            "is_job_post": True,
+            "cities": ["Noida"],
+            "remote": False,
+            "min_years": 4,
+            "salary_min_lakh_per_year": None,
+            "salary_max_lakh_per_year": None,
+        },
+    },
+    {
+        "post": """
+        Intern at Pixelmoor, Pune.
+        Stipend 25,000/month for 6 months.
+        Freshers welcome
+        """,
+        "expected": {
+            "is_job_post": True,
+            "cities": ["Pune"],
+            "remote": False,
+            "min_years": 0,
+            "salary_min_lakh_per_year": 3,
+            "salary_max_lakh_per_year": 3,
+        },
+    },
+    {
+        "post": """
+        We've closed the React Developer role at Ovantra
+        (Chennai, 12 LPA).
+        Thanks to everyone who applied!
+        """,
         "expected": {
             "is_job_post": False,
             "cities": [],
@@ -307,14 +323,116 @@ cases = [
         },
     },
     {
-        "post": "🚨URGENT hiring🚨 frontend devloper (React) @ Brightloop!! loc - BLR, remote ok for right candidate. exp 1-3 yrs, ctc upto 9 lpa + incentives. freshers pls dont apply 🙏",
+        "post": """
+        Data Engineer, Quillstack.
+        Mumbai or Gurugram.
+        5+ yrs.
+        Pay 1.2L to 1.5L per month
+        """,
+        "expected": {
+            "is_job_post": True,
+            "cities": ["Mumbai", "Gurugram"],
+            "remote": False,
+            "min_years": 5,
+            "salary_min_lakh_per_year": 14.4,
+            "salary_max_lakh_per_year": 18,
+        },
+    },
+    {
+        "post": """
+        Frontend Developer
+
+        Company: HackedIn Solutions
+        Location: Bengaluru, Karnataka, India
+        Working style: Hybrid
+        Experience: 1–4 years
+        Openings: 2
+
+        Responsibilities:
+        - Build production interfaces using React and TypeScript.
+        - Own performance budgets and improve Core Web Vitals.
+        - Implement accessible interfaces following WCAG 2.1 AA.
+        - Maintain and extend shared component libraries.
+
+        Requirements:
+        - Strong React and modern JavaScript.
+        - TypeScript experience in production.
+        - CSS, responsive design and animation.
+        - Understanding of browser rendering and accessibility.
+
+        Salary: ₹6 LPA – ₹13 LPA per year.
+        """,
+        "expected": {
+            "is_job_post": True,
+            "cities": ["Bengaluru"],
+            "remote": False,
+            "min_years": 1,
+            "salary_min_lakh_per_year": 6,
+            "salary_max_lakh_per_year": 13,
+        },
+    },
+    {
+        "post": """
+        Software Engineer II – Full Stack Developer
+
+        Company: Honeywell
+        Location: Bangalore, Karnataka
+        Working style: Hybrid
+        Experience: 4+ years
+
+        Tech stack:
+        React.js, .NET Core, Microsoft Azure.
+
+        Responsibilities:
+        - Design and build cloud-native SaaS applications.
+        - Develop full-stack features across UI, APIs and services.
+        - Work with microservices architecture.
+        - Handle deployment and application scalability.
+        - Mentor junior engineers.
+
+        Reports to: Senior Software Engineering Supervisor.
+        """,
         "expected": {
             "is_job_post": True,
             "cities": ["Bangalore"],
-            "remote": True,
-            "min_years": 1,
+            "remote": False,
+            "min_years": 4,
             "salary_min_lakh_per_year": None,
-            "salary_max_lakh_per_year": 9,
+            "salary_max_lakh_per_year": None,
+        },
+    },
+    {
+        "post": """
+        Senior Backend Engineer (Go)
+
+        Company: Estackly
+        Location: Remote, India
+        Employment: Full-time
+        Experience: 4+ years
+        Salary: ₹25–40 LPA
+        Posted: 31 October 2026
+
+        Responsibilities:
+        - Design and build backend features for checkout and payments.
+        - Integrate payment and courier providers.
+        - Improve query performance and background jobs.
+        - Maintain monitoring and platform reliability.
+        - Review code and write tests.
+
+        Requirements:
+        - 4+ years building production web backends.
+        - At least 2 years of Go experience.
+        - Strong SQL and PostgreSQL knowledge.
+        - Experience with payment or billing systems.
+        - Comfortable working remotely.
+        """,
+        "expected": {
+            "is_job_post": True,
+            "cities": [],
+            "remote": True,
+            "min_years": 4,
+            "salary_min_lakh_per_year": 25,
+            "salary_max_lakh_per_year": 40,
         },
     },
 ]

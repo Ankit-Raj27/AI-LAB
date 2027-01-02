@@ -24,8 +24,7 @@ PROMPT = """Extract the job details from this post.
 Rules:
 - If the post is not offering a job, set is_job_post to false, cities to an empty list, remote to false, and every other field to null.
 - Salaries are in lakh rupees per year. If the post gives a monthly salary, multiply it by 12 then convert it to lakhs. for example 40,000 per month is 4.8 lakhs.
-- For city names, check if there exists any alternate name for it, for example write Mumbai instead of Bombay.
-
+- remote is true only if the post mentions remote or work from home. If the post says hybrid, remote is false. If the post doesn't mention remote work, set remote to false.
 Post:
 """
 
@@ -53,17 +52,32 @@ def call_model(text:str, max_tries:int) -> str:
                 raise
             time.sleep(2**attempt)
 
-
 def extract(text: str, max_tries: int = 3) -> Job:
     for attempt in range(max_tries):
-        reply_text = call_model(text)
+        reply_text = call_model(text,max_tries)
         try:
             job = Job.model_validate_json(reply_text)
+            job.cities = [normalize_city(city) for city in job.cities]
             return job
         except ValidationError:
             print("try", attempt + 1, "gave a bad reply.")
             if attempt >= max_tries - 1:
                 raise
+
+def normalize_city(city: str) -> str:
+    city = city.strip().lower()
+    if city in ["bombay", "mumbai"]:
+        return "Mumbai"
+    elif city in ["bangalore", "bengaluru"]:
+        return "Bangalore"
+    elif city in ["delhi", "new delhi"]:
+        return "Delhi"
+    elif city in ["kolkata", "calcutta"]:
+        return "Kolkata"
+    elif city in ["chennai", "madras"]:
+        return "Chennai"
+    else:
+        return city.title()
 
 if __name__ == "__main__":
     posts = [
